@@ -1,0 +1,5 @@
+{
+  "name": "Flower Pick Game",
+  "description": "A real-time multiplayer game where one player hides flowers and the other picks a hand.",
+  "requestFramePermissions": []
+}
